@@ -22,13 +22,14 @@ JWT Decoder takes a JWT token string as input and:
 
 This project uses the following NuGet packages:
 
-- **[Spectre.Console](https://spectreconsole.net/)** (v0.54.0) - Rich terminal UI framework for beautiful console output
-- **[Spectre.Console.Cli](https://spectreconsole.net/)** (v0.53.0) - Command-line parsing and execution framework
-- **[Spectre.Console.Json](https://spectreconsole.net/)** (v0.54.0) - JSON syntax highlighting for terminal output
+- **[Spectre.Console](https://spectreconsole.net/)** (v0.57.2) - Rich terminal UI framework for beautiful console output
+- **[Spectre.Console.Cli](https://spectreconsole.net/)** (v0.57.2) - Command-line parsing and execution framework
+- **[Spectre.Console.Json](https://spectreconsole.net/)** (v0.57.2) - JSON syntax highlighting for terminal output
+- **[TextCopy](https://www.nuget.org/packages/TextCopy/)** (v6.2.1) - Clipboard access
 
 ## Prerequisites
 
-- .NET 10.0 SDK or later
+- .NET 11.0 SDK or later
 
 ## Building the Project
 
@@ -56,12 +57,12 @@ dotnet publish -c Release -r win-x64 --self-contained true -p:PublishSingleFile=
 
 The executable will be generated at:
 ```
-JwtDecoder\bin\Release\net10.0\win-x64\publish\JwtDecoder.exe
+JwtDecoder\bin\Release\net11.0\win-x64\publish\JwtDecoder.exe
 ```
 
 ### Publish as Framework-Dependent
 
-For a smaller executable that requires .NET 10.0 to be installed:
+For a smaller executable that requires .NET 11.0 to be installed:
 
 ```powershell
 dotnet publish -c Release -r win-x64 --self-contained false
@@ -80,7 +81,7 @@ To use the `JwtDecoder` command from anywhere in your terminal:
 
 2. Add the publish directory to your PATH:
    ```powershell
-   $env:Path += ";C:\Privatespace\Labb\JwtDecoder\JwtDecoder\bin\Release\net10.0\win-x64\publish"
+   $env:Path += ";C:\Privatespace\Labb\JwtDecoder\JwtDecoder\bin\Release\net11.0\win-x64\publish"
    ```
 
 3. Save and reload your profile:
@@ -99,7 +100,7 @@ To use the `JwtDecoder` command from anywhere in your terminal:
 
 3. Click "New" and add the publish directory path:
    ```
-   C:\Privatespace\Labb\JwtDecoder\JwtDecoder\bin\Release\net10.0\win-x64\publish
+   C:\Privatespace\Labb\JwtDecoder\JwtDecoder\bin\Release\net11.0\win-x64\publish
    ```
 
 4. Click "OK" to save changes
@@ -111,7 +112,7 @@ To use the `JwtDecoder` command from anywhere in your terminal:
 Add an alias to your PowerShell profile:
 
 ```powershell
-Set-Alias jwt "C:\Privatespace\Labb\JwtDecoder\JwtDecoder\bin\Release\net10.0\win-x64\publish\JwtDecoder.exe"
+Set-Alias jwt "C:\Privatespace\Labb\JwtDecoder\JwtDecoder\bin\Release\net11.0\win-x64\publish\JwtDecoder.exe"
 ```
 
 ## Usage
